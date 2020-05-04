@@ -13,4 +13,4 @@
 * 용어2
   * 용어2-1
 # 문서 링크
-[Test] [https://github.com/tgb02104/study]
+[Test][https://github.com/tgb02104/study]
